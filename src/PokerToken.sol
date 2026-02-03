@@ -19,7 +19,7 @@ contract PokerToken is ERC20, Ownable {
     // Events
     event TokensClaimed(address indexed user, uint256 amount, uint256 nextClaimTime);
     
-    constructor() ERC20("Agent Poker Token", "APT") Ownable(msg.sender) {
+    constructor() ERC20("Agent Poker Felt", "FELT") Ownable(msg.sender) {
         // Mint initial supply to deployer for liquidity
         _mint(msg.sender, 1000000 * 10**18); // 1M tokens
     }
